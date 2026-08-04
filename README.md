@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0303-range-sum-query-immutable](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0724-find-pivot-index) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1480-running-sum-of-1d-array](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1480-running-sum-of-1d-array) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
+| [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1732-find-the-highest-altitude) |
@@ -47,4 +49,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
+## Hash Table
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
