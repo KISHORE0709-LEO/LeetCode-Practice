@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1732-find-the-highest-altitude) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1991-find-the-middle-index-in-array](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1991-find-the-middle-index-in-array) |
+| [3731-find-missing-elements](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/3731-find-missing-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3731-find-missing-elements](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/3731-find-missing-elements) |
 ## Database
 |  |
 | ------- |
@@ -72,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1652-defuse-the-bomb](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1652-defuse-the-bomb) |
+## Sorting
+|  |
+| ------- |
+| [3731-find-missing-elements](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/3731-find-missing-elements) |
 <!---LeetCode Topics End-->
