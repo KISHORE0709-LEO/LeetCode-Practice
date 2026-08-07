@@ -7,6 +7,7 @@ class Solution(object):
         # Example: 2 7 9 3 1 -> 2 7 9 3
         # Case 2: Rob from 1 .... n-1 (Ignore the first house.)
         # Example: 2 7 9 3 1 -> 7 9 3 1
+        
 
     def helper(self, nums):
         n = len(nums)
@@ -31,3 +32,12 @@ class Solution(object):
 
         return max(self.helper(nums[:-1]), self.helper(nums[1:]))
         
+    '''So the algorithm is
+                If only one house return nums[0]
+
+                answer1 = HouseRobber(nums[:-1])
+
+                answer2 = HouseRobber(nums[1:])
+
+                return max(answer1, answer2)
+'''
