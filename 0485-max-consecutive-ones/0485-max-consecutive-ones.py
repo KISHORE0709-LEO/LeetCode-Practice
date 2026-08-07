@@ -4,6 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
+        # Simpler Counting Approach
         count = 0
         maxCount = 0
 
@@ -16,6 +17,8 @@ class Solution(object):
 
         return maxCount
 
+
+# SLIDING WINDOW
 # class Solution(object):
 #     def findMaxConsecutiveOnes(self, nums):
 #         """
