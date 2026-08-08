@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0213-house-robber-ii) |
 | [0303-range-sum-query-immutable](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
+| [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0713-subarray-product-less-than-k) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -101,11 +103,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [3731-find-missing-elements](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 | [0713-subarray-product-less-than-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1004-max-consecutive-ones-iii) |
 ## Math
@@ -130,4 +134,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+## Two Pointers
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
