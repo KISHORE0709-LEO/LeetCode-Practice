@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0213-house-robber-ii) |
 | [0303-range-sum-query-immutable](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0303-range-sum-query-immutable) |
 | [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
+| [0403-frog-jump](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0713-subarray-product-less-than-k) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0213-house-robber-ii) |
+| [0403-frog-jump](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
