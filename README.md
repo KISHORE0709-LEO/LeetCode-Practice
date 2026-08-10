@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0403-frog-jump](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
+| [1143-longest-common-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1143-longest-common-subsequence) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Divide and Conquer
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+| [1143-longest-common-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
 |  |
@@ -140,4 +142,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0349-intersection-of-two-arrays) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
