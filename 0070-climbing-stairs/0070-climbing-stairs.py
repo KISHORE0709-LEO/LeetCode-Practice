@@ -50,11 +50,11 @@
 
 class Solution:
     def climbStairs(self, n):
-        if n == 0 or n == 1:
-            return 1
-        prev, curr = 1, 1
-        for i in range(2, n+1):
-            temp = curr
-            curr = prev + curr
-            prev = temp
-        return curr
+        one = 1
+        two = 1
+
+        for i in range (n-1):
+            temp = one
+            one = one + two
+            two = temp
+        return one
