@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0213-house-robber-ii) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+| [0072-edit-distance](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0072-edit-distance) |
 | [1143-longest-common-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1143-longest-common-subsequence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Sliding Window
