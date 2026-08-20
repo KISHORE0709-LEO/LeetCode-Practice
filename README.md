@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0724-find-pivot-index) |
+| [0746-min-cost-climbing-stairs](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0403-frog-jump](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0403-frog-jump) |
 | [0509-fibonacci-number](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0746-min-cost-climbing-stairs) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1143-longest-common-subsequence) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/KISHORE0709-LEO/LeetCode-Practice/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
